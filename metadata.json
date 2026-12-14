@@ -1,0 +1,6 @@
+{
+  "name": "KITNET ADM PRÓ",
+  "description": "Sistema administrativo completo de kitnets, moradores, contratos e finanças com auditoria histórica, backup privado em JSON e sincronização offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
